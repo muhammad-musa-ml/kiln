@@ -1,6 +1,698 @@
 {
  "items": [
   {
+   "id": "d39aa31ed33b5492",
+   "url": "https://www.instagram.com/p/Ddqj0svm6yq/",
+   "kind": "guide",
+   "action": "apply",
+   "title": "Design references and practical critique for AI-assisted interfaces",
+   "hook": "Use references for a real task, then review the screen in measurable passes.",
+   "summary": "The sources connect visual references with a repeatable critique. Borrow a technique for a specific task, then change one small part of the interface and compare it with a saved baseline. The dashboard reel adds a six-pass example with concrete spacing, color and motion choices.",
+   "slide_count": 0,
+   "source_urls": [
+    "https://www.instagram.com/p/Ddqj0svm6yq/",
+    "https://www.instagram.com/reel/DfcnAJFhAa1/",
+    "https://www.instagram.com/reel/DfcPdV-kzd2/",
+    "https://www.instagram.com/reel/DfEu7TDPiVO/"
+   ],
+   "source_count": 4,
+   "contents": {
+    "project": true,
+    "prompt": true,
+    "commands": true,
+    "pdf": true,
+    "transcript": true,
+    "research": true
+   },
+   "note": {
+    "sections": [
+     {
+      "heading": "Introduction: The Vibe Coded Aesthetic Problem",
+      "detail": "Slide 1 introduces the common issue where AI-generated apps look identical with the same purple gradients, cards, and fonts. It promises four free design resources to help developers fix this aesthetic limitation.",
+      "html": "<p>Slide 1 introduces the common issue where AI-generated apps look identical with the same purple gradients, cards, and fonts. It promises four free design resources to help developers fix this aesthetic limitation.</p>\n"
+     },
+     {
+      "heading": "Resource 1: godly.design for Layout Inspiration",
+      "detail": "Slide 2 highlights godly.design, a curated gallery of top-tier web designs. Users are instructed to screenshot layouts they like and prompt Claude to match the spacing, typography, and structural decisions.",
+      "html": "<p>Slide 2 highlights godly.design, a curated gallery of top-tier web designs. Users are instructed to screenshot layouts they like and prompt Claude to match the spacing, typography, and structural decisions.</p>\n"
+     },
+     {
+      "heading": "Resource 2: transitions.dev for UI Animations",
+      "detail": "Slide 3 features transitions.dev, a library of copy-paste UI animations like card hovers, success checks, sliding tabs, and notification badges. It also integrates directly as a skill for Claude Code.",
+      "html": "<p>Slide 3 features transitions.dev, a library of copy-paste UI animations like card hovers, success checks, sliding tabs, and notification badges. It also integrates directly as a skill for Claude Code.</p>\n"
+     },
+     {
+      "heading": "Resource 3: animos.app for Browser-Based Launch Videos",
+      "detail": "Slide 4 showcases animos.app, a browser tool that turns app screenshots into looping launch videos using templates, eliminating the need for complex video editing software like After Effects.",
+      "html": "<p>Slide 4 showcases animos.app, a browser tool that turns app screenshots into looping launch videos using templates, eliminating the need for complex video editing software like After Effects.</p>\n"
+     },
+     {
+      "heading": "Resource 4: deck.gallery for Pitch Deck Layouts",
+      "detail": "Slide 5 introduces deck.gallery, featuring over 200 real pitch decks and 9,000 slides from prominent companies like OpenAI and Perplexity to help developers structure their product pitches.",
+      "html": "<p>Slide 5 introduces deck.gallery, featuring over 200 real pitch decks and 9,000 slides from prominent companies like OpenAI and Perplexity to help developers structure their product pitches.</p>\n"
+     },
+     {
+      "heading": "Call to Action: Get the Links and Guides",
+      "detail": "Slide 6 prompts users to comment 'LINKS' to receive direct links to all four resources along with a guide on how to use each one effectively with Claude.",
+      "html": "<p>Slide 6 prompts users to comment 'LINKS' to receive direct links to all four resources along with a guide on how to use each one effectively with Claude.</p>\n"
+     },
+     {
+      "heading": "Source takeaways",
+      "detail": "The reel’s most transferable ideas are to make the main action prominent, show the real product, and group information with spacing. Pair visual changes with readable copy, consistent iconography, and clear loading feedback.\n\nPrompt Motion pairs examples with creation direction. Eyecandy gives visual techniques names you can communicate. React Bits provides working React component examples. Together they help turn a vague redesign request into a small, observable brief.\n\nOne screen and six small passes make design decisions easy to review. Use the method to improve hierarchy and legibility while keeping the underlying task stable. The reel is a visual demonstration. Its final shot changes the displayed data and copy, so it does not isolate the effect of styling.",
+      "html": "<p>The reel&#x27;s most transferable ideas are to make the main action prominent, show the real product, and group information with spacing. Pair visual changes with readable copy, consistent iconography, and clear loading feedback.</p>\n<p>Prompt Motion pairs examples with creation direction. Eyecandy gives visual techniques names you can communicate. React Bits provides working React component examples. Together they help turn a vague redesign request into a small, observable brief.</p>\n<p>One screen and six small passes make design decisions easy to review. Use the method to improve hierarchy and legibility while keeping the underlying task stable. The reel is a visual demonstration. Its final shot changes the displayed data and copy, so it does not isolate the effect of styling.</p>\n"
+     }
+    ],
+    "entities": [
+     {
+      "name": "Claude",
+      "type": "tool",
+      "why": "AI assistant used to match design decisions from screenshots."
+     },
+     {
+      "name": "Claude Code",
+      "type": "tool",
+      "why": "Agentic coding tool that integrates with transitions.dev skills."
+     },
+     {
+      "name": "OpenAI",
+      "type": "company",
+      "why": "Brand whose pitch decks are featured on deck.gallery."
+     },
+     {
+      "name": "Perplexity",
+      "type": "company",
+      "why": "Brand whose pitch decks are featured on deck.gallery."
+     }
+    ],
+    "topics": [
+     "ai development",
+     "claude ai",
+     "nocode",
+     "ui ux",
+     "web design",
+     "accessibility",
+     "design critique",
+     "visual hierarchy",
+     "design references",
+     "motion",
+     "react bits",
+     "contrast",
+     "dashboard design",
+     "design review",
+     "reduced motion",
+     "unslop"
+    ],
+    "commands": [
+     "claude plugin install unslop --marketplace heydamir/unslop --scope local\n",
+     "git clone https://github.com/heydamir/unslop"
+    ],
+    "prompts": [
+     {
+      "heading": "Reusable research prompt",
+      "detail": "Review this screen against the main user task. Propose three changes to hierarchy, copy and feedback, then record the before and after states and keyboard checks.",
+      "html": "<p>Review this screen against the main user task. Propose three changes to hierarchy, copy and feedback, then record the before and after states and keyboard checks.</p>\n"
+     },
+     {
+      "heading": "Reusable research prompt",
+      "detail": "Build a one-screen brief using these references. Extract a specific technique from each, describe what it communicates, and include a no-motion fallback plus two observable tests.",
+      "html": "<p>Build a one-screen brief using these references. Extract a specific technique from each, describe what it communicates, and include a no-motion fallback plus two observable tests.</p>\n"
+     },
+     {
+      "heading": "Reusable review prompt",
+      "detail": "Audit an original dashboard in six passes: spacing, color, icons, type, depth, motion. Freeze the data, copy, and task. For each pass show the change and what it improves. Check contrast against adjacent rendered colors, keyboard access, and immediate final values with reduced motion.",
+      "html": "<p>Audit an original dashboard in six passes: spacing, color, icons, type, depth, motion. Freeze the data, copy, and task. For each pass show the change and what it improves. Check contrast against adjacent rendered colors, keyboard access, and immediate final values with reduced motion.</p>\n"
+     },
+     {
+      "heading": "Reusable prompt",
+      "detail": "```text\nPick one useful design reference. Explain which task it supports. Audit the existing screen for spacing, color, icons, type, depth and motion. Keep fixture data, copy and controls fixed. Log the before and after and verify keyboard access, contrast and reduced motion before recommending changes.\n```",
+      "html": "<pre><code class=\"language-text\">Pick one useful design reference. Explain which task it supports. Audit the existing screen for spacing, color, icons, type, depth and motion. Keep fixture data, copy and controls fixed. Log the before and after and verify keyboard access, contrast and reduced motion before recommending changes.\n</code></pre>\n"
+     }
+    ],
+    "research_date": "28 Sep 2026",
+    "evidence_notice": "This topic combines several sources. The guide synthesizes their overlap and differences; each original source remains listed below."
+   },
+   "enrich": {
+    "what_it_is": "The reel’s most transferable ideas are to make the main action prominent, show the real product, and group information with spacing. Pair visual changes with readable copy, consistent iconography, and clear loading feedback.",
+    "project": {
+     "name": "Measure a dashboard design review",
+     "one_liner": "Validate interface changes with a fixed data fixture.",
+     "scope": "Choose an original dashboard. Record the path to one primary task and one metric. Compare the same data and actions before and after on mobile and desktop. Include measured contrast, keyboard focus order, narrow-width wrapping, and reduced-motion results in the evidence sheet.",
+     "stack": [],
+     "milestones": [
+      {
+       "step": "Capture the baseline",
+       "outcome": "Save fixture views and keyboard tasks."
+      },
+      {
+       "step": "Run and measure each pass",
+       "outcome": "Record the screenshots, contrast and motion checks."
+      }
+     ]
+    },
+    "next_action": "Use the worksheet to run the proposed exercise."
+   },
+   "progress": "ready",
+   "tags": {
+    "action": [
+     "apply",
+     "reference"
+    ],
+    "section": [
+     "claude-prompting/claude-code-skills",
+     "media-generation/motion-graphics-video",
+     "shipping-quality/design"
+    ],
+    "topic": [
+     "accessibility",
+     "ai development",
+     "claude ai",
+     "contrast",
+     "dashboard design",
+     "design critique",
+     "design references",
+     "design review",
+     "motion",
+     "nocode",
+     "react bits",
+     "reduced motion",
+     "ui ux",
+     "unslop",
+     "visual hierarchy",
+     "web design"
+    ]
+   },
+   "followup": {
+    "answer_html": "<h2>Strengths and best use</h2>\n<p>The sources connect visual references with a repeatable critique. Borrow a technique for a specific task, then change one small part of the interface and compare it with a saved baseline. The dashboard reel adds a six-pass example with concrete spacing, color and motion choices.</p>\n<h2>Choose the reference for the job</h2>\n<p>Use <a href=\"https://godly.design/websites\">Godly</a> to study composition and <a href=\"https://transitions.dev/\">transitions.dev</a> for interaction examples. <a href=\"https://animos.app/\">Animos</a> helps explore motion from screenshots, and <a href=\"https://deck.gallery/\">Deck Gallery</a> serves presentation references. Confirm access and export terms for a specific use.</p>\n<p><a href=\"https://prompt-motion.com/\">Prompt Motion</a> pairs movement examples with creation direction, <a href=\"https://eyecannndy.com/technique/parallax\">Eyecandy</a> names techniques, and <a href=\"https://github.com/DavidHDev/react-bits\">React Bits</a> has practical component examples, including its <a href=\"https://reactbits.dev/c/text-animations/tech-text\">Tech Text demo</a>. Review the chosen asset's license and dependencies. Bring back the idea, then apply it in your own product's visual language.</p>\n<h2>Make changes in reviewable passes</h2>\n<p>Freeze representative data, text, and task before taking screenshots. The dashboard reel's final shot changes both figures and copy. It illustrates how a screen can look after a review and provides no controlled outcome.</p>\n<ol>\n<li>Align card padding and gaps to a small spacing scale. Keep the useful exceptions.</li>\n<li>Use one accent with purpose. Approximate orange <code>#EA4A28</code> yields 3.81:1 on white and 3.29:1 on warm <code>#F1EEE9</code>. For normal text, darker <code>#C23A15</code> gives 5.37:1 and 4.64:1 respectively. Check actual adjacent colors. <a href=\"https://www.w3.org/WAI/WCAG22/Understanding/contrast-minimum.html\">Text contrast</a> and <a href=\"https://www.w3.org/WAI/WCAG22/Understanding/non-text-contrast.html\">non-text contrast</a> explain the thresholds.</li>\n<li>Pick consistent icons, keep visible labels where they clarify a task, and name icon-only controls. <a href=\"https://lucide.dev/guide/react/advanced/accessibility\">Lucide guidance</a>.</li>\n<li>Establish label, metric and title styles and test wrapping. Retain a suitable brand typeface.</li>\n<li>Use borders and shadows to show grouping. Keep keyboard focus visible.</li>\n<li>Limit motion to changes that explain something. Display final values immediately with <a href=\"https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/At-rules/@media/prefers-reduced-motion\">reduced motion</a>.</li>\n</ol>\n<h2>Use a public audit if it fits</h2>\n<p>Damir Sokolovsky's <a href=\"https://github.com/heydamir/unslop\">Unslop repository</a> documents a separate nine-pass process, including copy, layout and visual treatment. The private prompts offered in the reels remain unverified. Inspect the public skill and its scripts in a scratch repository. The publisher and <a href=\"https://code.claude.com/docs/en/plugins/install\">Claude install docs</a> document the project-local installation below.</p>\n<pre><code class=\"language-sh\">claude plugin install unslop --marketplace heydamir/unslop --scope local\n</code></pre>\n<p>Use <code>/unslop</code> in Claude Code. For Codex, use the skill installer from the repository README, then invoke <code>$unslop</code> in a fresh session.</p>\n<h2>Project idea</h2>\n<p>Choose an original dashboard. Record the path to one primary task and one metric. Compare the same data and actions before and after on mobile and desktop. Include measured contrast, keyboard focus order, narrow-width wrapping, and reduced-motion results in the evidence sheet.</p>\n<h2>Reusable prompt</h2>\n<pre><code class=\"language-text\">Pick one useful design reference. Explain which task it supports. Audit the existing screen for spacing, color, icons, type, depth and motion. Keep fixture data, copy and controls fixed. Log the before and after and verify keyboard access, contrast and reduced motion before recommending changes.\n</code></pre>\n",
+    "answered": "fully",
+    "artifacts": [
+     {
+      "file": "ddqj0svm6yq.pdf",
+      "title": "Four Free Design Resources to Fix Generic Vibe Coded Apps (original slides)",
+      "kind": "pdf",
+      "pages": 6
+     },
+     {
+      "file": "1e3b8a2e8981be36-kiln-guide.md",
+      "title": "Practical research guide",
+      "about": "Current research, verified sources, commands and next steps",
+      "kind": "md",
+      "pages": 0
+     },
+     {
+      "file": "1e3b8a2e8981be36-kiln-guide.pdf",
+      "title": "Practical research guide (PDF)",
+      "about": "Printable guide with source links",
+      "kind": "pdf",
+      "pages": 1
+     },
+     {
+      "file": "1e3b8a2e8981be36-unslop-worksheet.csv",
+      "title": "Unslop a screen with hierarchy, contrast, and product evidence worksheet",
+      "about": "Blank evidence worksheet for the proposed exercise.",
+      "kind": "csv",
+      "pages": 0
+     },
+     {
+      "file": "681dd08bf58cf780-kiln-guide.md",
+      "title": "Practical research guide",
+      "about": "Current research, verified sources, commands and next steps",
+      "kind": "md",
+      "pages": 0
+     },
+     {
+      "file": "681dd08bf58cf780-kiln-guide.pdf",
+      "title": "Practical research guide (PDF)",
+      "about": "Printable guide with source links",
+      "kind": "pdf",
+      "pages": 1
+     },
+     {
+      "file": "681dd08bf58cf780-refs-worksheet.csv",
+      "title": "Design references for brief writing and motion prototypes worksheet",
+      "about": "Blank evidence worksheet for the proposed exercise.",
+      "kind": "csv",
+      "pages": 0
+     },
+     {
+      "file": "d207ebc3bad7f737-kiln-guide.md",
+      "title": "Practical research guide",
+      "about": "Current research, verified sources, commands and next steps",
+      "kind": "md",
+      "pages": 0
+     },
+     {
+      "file": "d207ebc3bad7f737-kiln-guide.pdf",
+      "title": "Practical research guide (PDF)",
+      "about": "Printable guide with source links",
+      "kind": "pdf",
+      "pages": 2
+     },
+     {
+      "file": "d207ebc3bad7f737-unslop-dashboard-worksheet.csv",
+      "title": "Dashboard pass and accessibility worksheet",
+      "about": "Blank worksheet for recording fixed-data comparisons.",
+      "kind": "csv",
+      "pages": 0
+     },
+     {
+      "file": "topic-guide.pdf",
+      "title": "Unified topic guide",
+      "kind": "pdf",
+      "pages": 2
+     }
+    ],
+    "sources": [
+     {
+      "url": "https://transitions.dev",
+      "title": "transitions.dev homepage"
+     },
+     {
+      "url": "https://transitions.dev/skill.html",
+      "title": "transitions.dev - Claude Code skill page"
+     },
+     {
+      "url": "https://transitions.dev/pro.html",
+      "title": "transitions.dev - Pro pricing page"
+     },
+     {
+      "url": "https://transitions.dev/terms.html",
+      "title": "transitions.dev - Terms page"
+     },
+     {
+      "url": "https://code.claude.com/docs/en/skills",
+      "title": "Extend Claude with skills - Claude Code Docs"
+     },
+     {
+      "url": "https://code.claude.com/docs/en/plugins",
+      "title": "Plugins overview - Claude Code Docs"
+     },
+     {
+      "url": "https://www.skills.sh/agent/claude-code",
+      "title": "Skills for Claude Code - Install via the skills CLI"
+     },
+     {
+      "url": "https://godly.design",
+      "title": "godly.design homepage"
+     },
+     {
+      "url": "https://godly.design/websites",
+      "title": "godly.design/websites"
+     },
+     {
+      "url": "https://www.gooddesign.tools/tools/godly",
+      "title": "Godly | Good Design Tools directory listing"
+     },
+     {
+      "url": "https://deck.gallery",
+      "title": "deck.gallery homepage"
+     },
+     {
+      "url": "https://deck.gallery/pricing",
+      "title": "deck.gallery/pricing"
+     },
+     {
+      "url": "https://www.deck.gallery/info/",
+      "title": "deck.gallery/info/"
+     },
+     {
+      "url": "https://deckgallery.substack.com/",
+      "title": "deck.gallery Substack by Muharrem"
+     },
+     {
+      "url": "https://makerstack.co/reviews/animos-app-review/",
+      "title": "Animos Review (2026) - MakerStack"
+     },
+     {
+      "url": "https://www.producthunt.com/products/animos-app",
+      "title": "Animos App | Product Hunt"
+     },
+     {
+      "url": "https://www.visalytica.com/tool/animos-app",
+      "title": "Animos App | Visalytica"
+     },
+     {
+      "key": "unslop",
+      "url": "https://github.com/heydamir/unslop",
+      "resolved_url": "https://github.com/heydamir/unslop",
+      "title": "unslop",
+      "checked_at": "2026-11-12",
+      "chars": 3416,
+      "status": 200
+     },
+     {
+      "key": "w3c",
+      "url": "https://www.w3.org/WAI/WCAG22/Understanding/contrast-minimum.html",
+      "resolved_url": "https://www.w3.org/WAI/WCAG22/Understanding/contrast-minimum.html",
+      "title": "w3c",
+      "checked_at": "2026-11-12",
+      "chars": 27805,
+      "status": 200
+     },
+     {
+      "key": "targets",
+      "url": "https://www.w3.org/WAI/WCAG22/Understanding/target-size-minimum.html",
+      "resolved_url": "https://www.w3.org/WAI/WCAG22/Understanding/target-size-minimum.html",
+      "title": "targets",
+      "checked_at": "2026-11-12",
+      "chars": 19760,
+      "status": 200
+     },
+     {
+      "key": "motion",
+      "url": "https://motion.dev/docs/react-use-reduced-motion",
+      "resolved_url": "https://motion.dev/docs/react-use-reduced-motion",
+      "title": "motion",
+      "checked_at": "2026-11-12",
+      "chars": 1004,
+      "status": 200
+     },
+     {
+      "key": "refs",
+      "url": "https://prompt-motion.com/",
+      "resolved_url": "https://prompt-motion.com/",
+      "title": "refs",
+      "checked_at": "2026-11-12",
+      "chars": 7181,
+      "status": 200
+     },
+     {
+      "key": "refskill",
+      "url": "https://github.com/furkancingoz/prompt-motion-skill",
+      "resolved_url": "https://github.com/furkancingoz/prompt-motion-skill",
+      "title": "refskill",
+      "checked_at": "2026-11-12",
+      "chars": 17936,
+      "status": 200
+     },
+     {
+      "key": "eye",
+      "url": "https://eyecannndy.com/technique/parallax",
+      "resolved_url": "https://eyecannndy.com/technique/parallax",
+      "title": "eye",
+      "checked_at": "2026-11-12",
+      "chars": 429,
+      "status": 200
+     },
+     {
+      "key": "reactbits",
+      "url": "https://github.com/DavidHDev/react-bits",
+      "resolved_url": "https://github.com/DavidHDev/react-bits",
+      "title": "reactbits",
+      "checked_at": "2026-11-12",
+      "chars": 4129,
+      "status": 200
+     },
+     {
+      "key": "techtext",
+      "url": "https://reactbits.dev/c/text-animations/tech-text",
+      "resolved_url": "https://reactbits.dev/c/text-animations/tech-text",
+      "title": "techtext",
+      "checked_at": "2026-11-12",
+      "chars": 629,
+      "status": 200
+     },
+     {
+      "title": "Unslop repository",
+      "url": "https://github.com/heydamir/unslop",
+      "resolved_url": "https://github.com/heydamir/unslop",
+      "status": 200,
+      "checked_at": "2026-12-01"
+     },
+     {
+      "title": "Unslop skill instructions",
+      "url": "https://github.com/heydamir/unslop/blob/main/skills/unslop/SKILL.md",
+      "resolved_url": "https://github.com/heydamir/unslop/blob/main/skills/unslop/SKILL.md",
+      "status": 200,
+      "checked_at": "2026-12-01"
+     },
+     {
+      "title": "Claude Code install documentation",
+      "url": "https://code.claude.com/docs/en/plugins/install",
+      "resolved_url": "https://code.claude.com/docs/en/plugins/install",
+      "status": 200,
+      "checked_at": "2026-12-01"
+     },
+     {
+      "title": "WCAG text contrast",
+      "url": "https://www.w3.org/WAI/WCAG22/Understanding/contrast-minimum.html",
+      "resolved_url": "https://www.w3.org/WAI/WCAG22/Understanding/contrast-minimum.html",
+      "status": 200,
+      "checked_at": "2026-12-01"
+     },
+     {
+      "title": "WCAG non-text contrast",
+      "url": "https://www.w3.org/WAI/WCAG22/Understanding/non-text-contrast.html",
+      "resolved_url": "https://www.w3.org/WAI/WCAG22/Understanding/non-text-contrast.html",
+      "status": 200,
+      "checked_at": "2026-12-01"
+     },
+     {
+      "title": "Reduced motion",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/At-rules/@media/prefers-reduced-motion",
+      "resolved_url": "https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/At-rules/@media/prefers-reduced-motion",
+      "status": 200,
+      "checked_at": "2026-12-01"
+     },
+     {
+      "title": "Material baseline grids",
+      "url": "https://m1.material.io/layout/metrics-keylines.html",
+      "resolved_url": "https://m1.material.io/layout/metrics-keylines.html",
+      "status": 200,
+      "checked_at": "2026-12-01"
+     },
+     {
+      "title": "Inter",
+      "url": "https://github.com/rsms/inter",
+      "resolved_url": "https://github.com/rsms/inter",
+      "status": 200,
+      "checked_at": "2026-12-01"
+     },
+     {
+      "title": "Lucide accessibility",
+      "url": "https://lucide.dev/guide/react/advanced/accessibility",
+      "resolved_url": "https://lucide.dev/guide/react/advanced/accessibility",
+      "status": 200,
+      "checked_at": "2026-12-01"
+     }
+    ]
+   },
+   "links": [
+    {
+     "url": "https://animos.app",
+     "label": "Browser-based launch video generator",
+     "alive": true,
+     "page_title": "animos — Motion templates for design showcases"
+    },
+    {
+     "url": "https://code.claude.com/docs/en/plugins/install",
+     "label": "Claude Code install documentation",
+     "alive": true,
+     "page_title": "Claude Code install documentation"
+    },
+    {
+     "url": "https://deck.gallery",
+     "label": "Pitch deck and slide database",
+     "alive": true,
+     "page_title": "Deck.gallery - Beautifully designed decks, curated"
+    },
+    {
+     "url": "https://deck.gallery/pricing",
+     "label": "deck.gallery Pro pricing and free-tier limits (confirmed)",
+     "alive": true,
+     "page_title": "Membership - Deck.gallery"
+    },
+    {
+     "url": "https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/At-rules/@media/prefers-reduced-motion",
+     "label": "Reduced motion",
+     "alive": true,
+     "page_title": "Reduced motion"
+    },
+    {
+     "url": "https://eyecannndy.com/technique/parallax",
+     "label": "eye",
+     "alive": true,
+     "page_title": "eye"
+    },
+    {
+     "url": "https://github.com/DavidHDev/react-bits",
+     "label": "reactbits",
+     "alive": true,
+     "page_title": "reactbits"
+    },
+    {
+     "url": "https://github.com/furkancingoz/prompt-motion-skill",
+     "label": "refskill",
+     "alive": true,
+     "page_title": "refskill"
+    },
+    {
+     "url": "https://github.com/heydamir/unslop",
+     "label": "Unslop repository",
+     "alive": true,
+     "page_title": "Unslop repository"
+    },
+    {
+     "url": "https://github.com/heydamir/unslop/blob/main/skills/unslop/SKILL.md",
+     "label": "Unslop skill instructions",
+     "alive": true,
+     "page_title": "Unslop skill instructions"
+    },
+    {
+     "url": "https://github.com/rsms/inter",
+     "label": "Inter",
+     "alive": true,
+     "page_title": "Inter"
+    },
+    {
+     "url": "https://godly.design",
+     "label": "Web design inspiration gallery",
+     "alive": true,
+     "page_title": "Godly — Design Inspiration"
+    },
+    {
+     "url": "https://godly.design/websites",
+     "label": "godly.design browse page (confirmed live, matches the post's link)",
+     "alive": true,
+     "page_title": "Godly Website Design Inspiration"
+    },
+    {
+     "url": "https://lucide.dev/guide/react/advanced/accessibility",
+     "label": "Lucide accessibility",
+     "alive": true,
+     "page_title": "Lucide accessibility"
+    },
+    {
+     "url": "https://m1.material.io/layout/metrics-keylines.html",
+     "label": "Material baseline grids",
+     "alive": true,
+     "page_title": "Material baseline grids"
+    },
+    {
+     "url": "https://motion.dev/docs/react-use-reduced-motion",
+     "label": "motion",
+     "alive": true,
+     "page_title": "motion"
+    },
+    {
+     "url": "https://prompt-motion.com/",
+     "label": "refs",
+     "alive": true,
+     "page_title": "refs"
+    },
+    {
+     "url": "https://reactbits.dev/c/text-animations/tech-text",
+     "label": "techtext",
+     "alive": true,
+     "page_title": "techtext"
+    },
+    {
+     "url": "https://transitions.dev",
+     "label": "UI transitions and animations library",
+     "alive": true,
+     "page_title": "Transitions.dev: UI transitions for AI agents"
+    },
+    {
+     "url": "https://transitions.dev/pro.html",
+     "label": "transitions.dev Pro pricing and what it gates (confirmed)",
+     "alive": true,
+     "page_title": "Transitions Pro: The essential UI transitions for web apps"
+    },
+    {
+     "url": "https://transitions.dev/skill.html",
+     "label": "transitions.dev Claude Code skill install page (confirmed)",
+     "alive": true,
+     "page_title": "Transitions.dev Skill — Teach your AI about product motion"
+    },
+    {
+     "url": "https://www.w3.org/WAI/WCAG22/Understanding/contrast-minimum.html",
+     "label": "WCAG text contrast",
+     "alive": true,
+     "page_title": "WCAG text contrast"
+    },
+    {
+     "url": "https://www.w3.org/WAI/WCAG22/Understanding/non-text-contrast.html",
+     "label": "WCAG non-text contrast",
+     "alive": true,
+     "page_title": "WCAG non-text contrast"
+    },
+    {
+     "url": "https://www.w3.org/WAI/WCAG22/Understanding/target-size-minimum.html",
+     "label": "targets",
+     "alive": true,
+     "page_title": "targets"
+    }
+   ],
+   "build_prompt": "# Build: Measure a dashboard design review\n\nValidate interface changes with a fixed data fixture.\n\nI want a working repository I can push to GitHub. Build it completely -\nrunnable code, tests where they make sense, and a README.\n\n## Scope\nBuild these:\n- Choose an original dashboard. Record the path to one primary task and one metric. Compare the same data and actions before and after on mobile and desktop. Include measured contrast\n- keyboard focus order\n- narrow-width wrapping\n- and reduced-motion results in the evidence sheet\n\n## Milestones - each must be verifiably done before the next\n1. **Capture the baseline**\n   - Done when: Save fixture views and keyboard tasks.\n2. **Run and measure each pass**\n   - Done when: Record the screenshots, contrast and motion checks.\n\n## Background\nThe reel’s most transferable ideas are to make the main action prominent, show the real product, and group information with spacing. Pair visual changes with readable copy, consistent iconography, and clear loading feedback.\n\n## Reference (checked and reachable)\n- animos — Motion templates for design showcases: https://animos.app\n- Claude Code install documentation: https://code.claude.com/docs/en/plugins/install\n- Deck.gallery - Beautifully designed decks, curated: https://deck.gallery\n- Membership - Deck.gallery: https://deck.gallery/pricing\n- Reduced motion: https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/At-rules/@media/prefers-reduced-motion\n- eye: https://eyecannndy.com/technique/parallax\n\n## How I want it delivered\n- A single repository, ready to `git init` and push.\n- Pin every dependency to the versions above.\n- Tests that actually run. Python tests are run with pytest before\n  any of this is published, and a failure stops the whole thing.\n- A README that explains what it does and how to run it, written plainly.\n- No placeholder code and no TODO stubs - if something is out of scope,\n  leave it out rather than stubbing it.\n\n## How to write it\n\nWrite the way I write. A graduate student saying plainly what\nsomething does. First person where it is natural. Short sentences. No selling.\n\nPlain ASCII punctuation only. No em dashes, en dashes, arrows, middots, curly\nquotes, bullet characters, ellipsis characters, check marks or emoji. Hyphens\nand straight quotes are fine.\n\nNever say or imply that any AI tool, model or assistant had a hand in this.\nNo co-author lines, no credit, no mention of one anywhere. Naming a library\nthe project genuinely depends on is fine.\n\nDo not use any of these words or phrases: seamless, seamlessly, elevate, unlock, leverage, dive into, deep dive, delve, a testament to, in the realm of, it is important to note, worth noting that, furthermore, moreover, cutting edge, cutting-edge, state of the art, state-of-the-art, game changer, game-changer, best in class, best-in-class, empower, streamline, plethora, myriad, revolutionize, harness the, boasts, in today's, ever-evolving, at its core, robust and scalable, first-class, battle-tested, rock-solid, supercharge, effortlessly, in conclusion, let's explore, we'll explore, whether you're, look no further, the world of.\nDo not write \"not just X but Y\", or \"it is not X, it is Y\", or \"more than just\".\n\nComments explain why something is the way it is, not what the line does. No\ncomment blocks five lines long, no banner headers, no restating the function\nname in a docstring. If a comment would only repeat the code, leave it out.\n\nNo padding, no marketing, and no section that exists only so there is a\nsection.\n\nSource this came from: https://www.instagram.com/p/Ddqj0svm6yq/",
+   "related": [
+    {
+     "id": "33a9d2333371ac55",
+     "title": "Accessible website palettes and the 60-30-10 layout heuristic",
+     "why": "accessibility, visual hierarchy",
+     "score": 4
+    },
+    {
+     "id": "f53be664feada95c",
+     "title": "App marketing through launch channels and measured activation",
+     "why": "accessibility",
+     "score": 2
+    },
+    {
+     "id": "232bf47682f022fc",
+     "title": "App interaction quality under latency, errors, and different inputs",
+     "why": "accessibility",
+     "score": 2
+    },
+    {
+     "id": "fe9c129ddb93bd0f",
+     "title": "Assisted video production: visual editing, modular stages and measured costs",
+     "why": "Related subject",
+     "score": 1
+    },
+    {
+     "id": "66c103114a6cd5a7",
+     "title": "Claude Opus 5.5 vs GPT 6 Astra Motion Design Generation",
+     "why": "Related subject",
+     "score": 1
+    }
+   ],
+   "members": [
+    {
+     "id": "c2dc716cd4fa6bc1",
+     "title": "Four Free Design Resources to Fix Generic Vibe Coded Apps",
+     "source_urls": [
+      "https://www.instagram.com/p/Ddqj0svm6yq/"
+     ],
+     "transcript": ""
+    },
+    {
+     "id": "1e3b8a2e8981be36",
+     "title": "Unslop a screen with hierarchy, contrast, and product evidence",
+     "source_urls": [
+      "https://www.instagram.com/reel/DfcnAJFhAa1/"
+     ],
+     "transcript": "*Transcript produced with faster-whisper base.en; mishears corrected against the on-screen list and frame reads. Not verbatim-perfect.*\n\n> [0.0–5.2] Delete filler badges, drop redundant labels, and unitalicize the random word in your header.\n> [5.2–7.4] Only use mono where necessary.\n> [7.4–12.7] Use a design system, show the actual product, and enlarge the main feature.\n> [12.7–19.4] Group with spacing, add specificity to your headline, emphasize the CTA, add an accent color,\n> [19.4–23.3] keep icons consistent, remove unnecessary embellishments.\n> [23.3–26.9] Inner radius equals outer radius minus padding.\n> [26.9–33.5] Improve text contrast, wrap headline text properly, align by eye, not just by pixel size, tabular nums, add loading states, animate useful feedback.\n> [33.5–38.6] Follow for more."
+    },
+    {
+     "id": "681dd08bf58cf780",
+     "title": "Design references for brief writing and motion prototypes",
+     "source_urls": [
+      "https://www.instagram.com/reel/DfcPdV-kzd2/"
+     ],
+     "transcript": "Two mishears corrected against the on-screen text and caption: \"claw\" → \"Claude\" throughout (the on-screen headline says \"Claude\"), and the garbled ending → \"Comment VIBE and I'll send you all three\" (confirmed by the caption and the end card).\n\n- [0.0–4.0] If Claude keeps making a website look like AI slop, stop telling it to make it better.\n- [4.0–8.3] Give it better taste instead. These are the three websites that I use to transform my websites from this to this.\n- [8.3–13.6] Prompt Motion. It has over 200 motion graphics and you can actually see the prompt or the skill behind them.\n- [13.6–18.0] Second, Eye Candy. Find an effect that you like, learn what the actual technique is called, and then tell Claude exactly what you want.\n- [18.0–22.6] Third, React Bits. It's full of animated text, backgrounds, and website components you can actually use as references.\n- [22.6–27.1] That's the trick. Just give Claude your free references and tell it exactly what you like about each\n- [27.1–30.6] and watch it transform your websites in seconds.\n- [30.6–35.3] Comment VIBE and I'll send you all three."
+    },
+    {
+     "id": "d207ebc3bad7f737",
+     "title": "Review a dashboard in six measurable passes",
+     "source_urls": [
+      "https://www.instagram.com/reel/DfEu7TDPiVO/"
+     ],
+     "transcript": ""
+    }
+   ],
+   "slide_ext": ".jpg",
+   "pdf_file": "doc.pdf"
+  },
+  {
    "id": "f53be664feada95c",
    "url": "https://www.instagram.com/reel/DfLRrnzNW7v/",
    "kind": "guide",
@@ -409,14 +1101,14 @@
      "score": 3
     },
     {
-     "id": "33a9d2333371ac55",
-     "title": "Accessible website palettes and the 60-30-10 layout heuristic",
+     "id": "d39aa31ed33b5492",
+     "title": "Design references and practical critique for AI-assisted interfaces",
      "why": "accessibility",
      "score": 2
     },
     {
-     "id": "d39aa31ed33b5492",
-     "title": "Design references and practical critique for AI-assisted interfaces",
+     "id": "33a9d2333371ac55",
+     "title": "Accessible website palettes and the 60-30-10 layout heuristic",
      "why": "accessibility",
      "score": 2
     },
@@ -4446,547 +5138,6 @@
    ]
   },
   {
-   "id": "d39aa31ed33b5492",
-   "url": "https://www.instagram.com/p/Ddqj0svm6yq/",
-   "kind": "guide",
-   "action": "apply",
-   "title": "Design references and practical critique for AI-assisted interfaces",
-   "hook": "Turn examples into a brief and test design decisions against the real screen.",
-   "summary": "The three reels provide references for composition, motion and visual critique. Their strongest ideas are to name a technique, describe why it helps, show real product evidence and direct attention to the next action.",
-   "slide_count": 0,
-   "source_urls": [
-    "https://www.instagram.com/p/Ddqj0svm6yq/",
-    "https://www.instagram.com/reel/DfcnAJFhAa1/",
-    "https://www.instagram.com/reel/DfcPdV-kzd2/"
-   ],
-   "source_count": 3,
-   "contents": {
-    "project": true,
-    "prompt": true,
-    "commands": true,
-    "pdf": true,
-    "transcript": true,
-    "research": true
-   },
-   "note": {
-    "sections": [
-     {
-      "heading": "Introduction: The Vibe Coded Aesthetic Problem",
-      "detail": "Slide 1 introduces the common issue where AI-generated apps look identical with the same purple gradients, cards, and fonts. It promises four free design resources to help developers fix this aesthetic limitation.",
-      "html": "<p>Slide 1 introduces the common issue where AI-generated apps look identical with the same purple gradients, cards, and fonts. It promises four free design resources to help developers fix this aesthetic limitation.</p>\n"
-     },
-     {
-      "heading": "Resource 1: godly.design for Layout Inspiration",
-      "detail": "Slide 2 highlights godly.design, a curated gallery of top-tier web designs. Users are instructed to screenshot layouts they like and prompt Claude to match the spacing, typography, and structural decisions.",
-      "html": "<p>Slide 2 highlights godly.design, a curated gallery of top-tier web designs. Users are instructed to screenshot layouts they like and prompt Claude to match the spacing, typography, and structural decisions.</p>\n"
-     },
-     {
-      "heading": "Resource 2: transitions.dev for UI Animations",
-      "detail": "Slide 3 features transitions.dev, a library of copy-paste UI animations like card hovers, success checks, sliding tabs, and notification badges. It also integrates directly as a skill for Claude Code.",
-      "html": "<p>Slide 3 features transitions.dev, a library of copy-paste UI animations like card hovers, success checks, sliding tabs, and notification badges. It also integrates directly as a skill for Claude Code.</p>\n"
-     },
-     {
-      "heading": "Resource 3: animos.app for Browser-Based Launch Videos",
-      "detail": "Slide 4 showcases animos.app, a browser tool that turns app screenshots into looping launch videos using templates, eliminating the need for complex video editing software like After Effects.",
-      "html": "<p>Slide 4 showcases animos.app, a browser tool that turns app screenshots into looping launch videos using templates, eliminating the need for complex video editing software like After Effects.</p>\n"
-     },
-     {
-      "heading": "Resource 4: deck.gallery for Pitch Deck Layouts",
-      "detail": "Slide 5 introduces deck.gallery, featuring over 200 real pitch decks and 9,000 slides from prominent companies like OpenAI and Perplexity to help developers structure their product pitches.",
-      "html": "<p>Slide 5 introduces deck.gallery, featuring over 200 real pitch decks and 9,000 slides from prominent companies like OpenAI and Perplexity to help developers structure their product pitches.</p>\n"
-     },
-     {
-      "heading": "Call to Action: Get the Links and Guides",
-      "detail": "Slide 6 prompts users to comment 'LINKS' to receive direct links to all four resources along with a guide on how to use each one effectively with Claude.",
-      "html": "<p>Slide 6 prompts users to comment 'LINKS' to receive direct links to all four resources along with a guide on how to use each one effectively with Claude.</p>\n"
-     },
-     {
-      "heading": "Source takeaways",
-      "detail": "The reel’s most transferable ideas are to make the main action prominent, show the real product, and group information with spacing. Pair visual changes with readable copy, consistent iconography, and clear loading feedback.\n\nPrompt Motion pairs examples with creation direction. Eyecandy gives visual techniques names you can communicate. React Bits provides working React component examples. Together they help turn a vague redesign request into a small, observable brief.",
-      "html": "<p>The reel&#x27;s most transferable ideas are to make the main action prominent, show the real product, and group information with spacing. Pair visual changes with readable copy, consistent iconography, and clear loading feedback.</p>\n<p>Prompt Motion pairs examples with creation direction. Eyecandy gives visual techniques names you can communicate. React Bits provides working React component examples. Together they help turn a vague redesign request into a small, observable brief.</p>\n"
-     }
-    ],
-    "entities": [
-     {
-      "name": "Claude",
-      "type": "tool",
-      "why": "AI assistant used to match design decisions from screenshots."
-     },
-     {
-      "name": "Claude Code",
-      "type": "tool",
-      "why": "Agentic coding tool that integrates with transitions.dev skills."
-     },
-     {
-      "name": "OpenAI",
-      "type": "company",
-      "why": "Brand whose pitch decks are featured on deck.gallery."
-     },
-     {
-      "name": "Perplexity",
-      "type": "company",
-      "why": "Brand whose pitch decks are featured on deck.gallery."
-     }
-    ],
-    "topics": [
-     "ai development",
-     "claude ai",
-     "nocode",
-     "ui ux",
-     "web design",
-     "accessibility",
-     "design critique",
-     "visual hierarchy",
-     "design references",
-     "motion",
-     "react bits"
-    ],
-    "commands": [
-     "git clone https://github.com/heydamir/unslop\n"
-    ],
-    "prompts": [
-     {
-      "heading": "Reusable research prompt",
-      "detail": "Review this screen against the main user task. Propose three changes to hierarchy, copy and feedback, then record the before and after states and keyboard checks.",
-      "html": "<p>Review this screen against the main user task. Propose three changes to hierarchy, copy and feedback, then record the before and after states and keyboard checks.</p>\n"
-     },
-     {
-      "heading": "Reusable research prompt",
-      "detail": "Build a one-screen brief using these references. Extract a specific technique from each, describe what it communicates, and include a no-motion fallback plus two observable tests.",
-      "html": "<p>Build a one-screen brief using these references. Extract a specific technique from each, describe what it communicates, and include a no-motion fallback plus two observable tests.</p>\n"
-     },
-     {
-      "heading": "Reusable prompt",
-      "detail": "```text\nDraft a brief from these references. Specify which technique serves the user task, propose three screen changes, and give me a before-and-after test at mobile and desktop widths.\n```",
-      "html": "<pre><code class=\"language-text\">Draft a brief from these references. Specify which technique serves the user task, propose three screen changes, and give me a before-and-after test at mobile and desktop widths.\n</code></pre>\n"
-     }
-    ],
-    "research_date": "28 Sep 2026",
-    "evidence_notice": "This topic combines several sources. The guide synthesizes their overlap and differences; each original source remains listed below."
-   },
-   "enrich": {
-    "what_it_is": "The reel’s most transferable ideas are to make the main action prominent, show the real product, and group information with spacing. Pair visual changes with readable copy, consistent iconography, and clear loading feedback.",
-    "project": {
-     "name": "Design references and practical critique for AI-assisted interfaces",
-     "one_liner": "Turn examples into a brief and test design decisions against the real screen.",
-     "scope": "Design two versions of the same screen. Save references with their intended effect, keep content and the primary task constant, and compare task completion, time to locate the action, keyboard behavior and reduced-motion fallback.",
-     "stack": [],
-     "milestones": [
-      {
-       "step": "Establish a baseline",
-       "outcome": "Record evidence and a measurable success condition."
-      },
-      {
-       "step": "Run a small pilot",
-       "outcome": "Document observations and the next decision."
-      }
-     ]
-    },
-    "next_action": "Use the worksheet to run the proposed exercise."
-   },
-   "progress": "ready",
-   "tags": {
-    "action": [
-     "apply",
-     "reference"
-    ],
-    "section": [
-     "claude-prompting/claude-code-skills",
-     "media-generation/motion-graphics-video",
-     "shipping-quality/design"
-    ],
-    "topic": [
-     "accessibility",
-     "ai development",
-     "claude ai",
-     "design critique",
-     "design references",
-     "motion",
-     "nocode",
-     "react bits",
-     "ui ux",
-     "visual hierarchy",
-     "web design"
-    ]
-   },
-   "followup": {
-    "answer_html": "<h2>Strengths and best use</h2>\n<p>The three reels provide references for composition, motion and visual critique. Their strongest ideas are to name a technique, describe why it helps, show real product evidence and direct attention to the next action.</p>\n<h2>Choose the reference for the job</h2>\n<p>Use <a href=\"https://godly.design/websites\">Godly</a> to study composition and <a href=\"https://transitions.dev/\">transitions.dev</a> for interaction examples. Use <a href=\"https://animos.app/\">Animos</a> for screenshot-based motion experiments and <a href=\"https://deck.gallery/\">Deck Gallery</a> for presentation references. Confirm current export and access terms before committing to a tool.</p>\n<p><a href=\"https://prompt-motion.com/\">Prompt Motion</a> pairs motion examples with creation direction. <a href=\"https://eyecannndy.com/technique/parallax\">Eyecandy</a> illustrates named techniques. <a href=\"https://github.com/DavidHDev/react-bits\">React Bits</a> supplies concrete React examples. Its <a href=\"https://reactbits.dev/c/text-animations/tech-text\">Tech Text demo</a> can serve as a prototype reference. Review licenses, runtime dependencies and costs for the specific asset or component.</p>\n<h2>Make changes in reviewable passes</h2>\n<p>Identify one user task, clarify its main action and show a real product state. Remove redundant labels, group elements with spacing and check contrast, keyboard navigation, zoom and motion preferences. Use typography and an accent color to reinforce hierarchy. The public <a href=\"https://github.com/heydamir/unslop\">unslop repository</a> offers a design audit skill. The reel's private download remains unconfirmed. Its documented clone command allows review before installation.</p>\n<pre><code class=\"language-sh\">git clone https://github.com/heydamir/unslop\n</code></pre>\n<h2>Project idea</h2>\n<p>Design two versions of the same screen. Save references with their intended effect, keep content and the primary task constant, and compare task completion, time to locate the action, keyboard behavior and reduced-motion fallback.</p>\n<h2>Reusable prompt</h2>\n<pre><code class=\"language-text\">Draft a brief from these references. Specify which technique serves the user task, propose three screen changes, and give me a before-and-after test at mobile and desktop widths.\n</code></pre>\n",
-    "answered": "fully",
-    "artifacts": [
-     {
-      "file": "ddqj0svm6yq.pdf",
-      "title": "Four Free Design Resources to Fix Generic Vibe Coded Apps (original slides)",
-      "kind": "pdf",
-      "pages": 6
-     },
-     {
-      "file": "1e3b8a2e8981be36-kiln-guide.md",
-      "title": "Practical research guide",
-      "about": "Current research, verified sources, commands and next steps",
-      "kind": "md",
-      "pages": 0
-     },
-     {
-      "file": "1e3b8a2e8981be36-kiln-guide.pdf",
-      "title": "Practical research guide (PDF)",
-      "about": "Printable guide with source links",
-      "kind": "pdf",
-      "pages": 1
-     },
-     {
-      "file": "1e3b8a2e8981be36-unslop-worksheet.csv",
-      "title": "Unslop a screen with hierarchy, contrast, and product evidence worksheet",
-      "about": "Blank evidence worksheet for the proposed exercise.",
-      "kind": "csv",
-      "pages": 0
-     },
-     {
-      "file": "681dd08bf58cf780-kiln-guide.md",
-      "title": "Practical research guide",
-      "about": "Current research, verified sources, commands and next steps",
-      "kind": "md",
-      "pages": 0
-     },
-     {
-      "file": "681dd08bf58cf780-kiln-guide.pdf",
-      "title": "Practical research guide (PDF)",
-      "about": "Printable guide with source links",
-      "kind": "pdf",
-      "pages": 1
-     },
-     {
-      "file": "681dd08bf58cf780-refs-worksheet.csv",
-      "title": "Design references for brief writing and motion prototypes worksheet",
-      "about": "Blank evidence worksheet for the proposed exercise.",
-      "kind": "csv",
-      "pages": 0
-     },
-     {
-      "file": "topic-guide.pdf",
-      "title": "Unified topic guide",
-      "kind": "pdf",
-      "pages": 1
-     }
-    ],
-    "sources": [
-     {
-      "url": "https://transitions.dev",
-      "title": "transitions.dev homepage"
-     },
-     {
-      "url": "https://transitions.dev/skill.html",
-      "title": "transitions.dev - Claude Code skill page"
-     },
-     {
-      "url": "https://transitions.dev/pro.html",
-      "title": "transitions.dev - Pro pricing page"
-     },
-     {
-      "url": "https://transitions.dev/terms.html",
-      "title": "transitions.dev - Terms page"
-     },
-     {
-      "url": "https://code.claude.com/docs/en/skills",
-      "title": "Extend Claude with skills - Claude Code Docs"
-     },
-     {
-      "url": "https://code.claude.com/docs/en/plugins",
-      "title": "Plugins overview - Claude Code Docs"
-     },
-     {
-      "url": "https://www.skills.sh/agent/claude-code",
-      "title": "Skills for Claude Code - Install via the skills CLI"
-     },
-     {
-      "url": "https://godly.design",
-      "title": "godly.design homepage"
-     },
-     {
-      "url": "https://godly.design/websites",
-      "title": "godly.design/websites"
-     },
-     {
-      "url": "https://www.gooddesign.tools/tools/godly",
-      "title": "Godly | Good Design Tools directory listing"
-     },
-     {
-      "url": "https://deck.gallery",
-      "title": "deck.gallery homepage"
-     },
-     {
-      "url": "https://deck.gallery/pricing",
-      "title": "deck.gallery/pricing"
-     },
-     {
-      "url": "https://www.deck.gallery/info/",
-      "title": "deck.gallery/info/"
-     },
-     {
-      "url": "https://deckgallery.substack.com/",
-      "title": "deck.gallery Substack by Muharrem"
-     },
-     {
-      "url": "https://makerstack.co/reviews/animos-app-review/",
-      "title": "Animos Review (2026) - MakerStack"
-     },
-     {
-      "url": "https://www.producthunt.com/products/animos-app",
-      "title": "Animos App | Product Hunt"
-     },
-     {
-      "url": "https://www.visalytica.com/tool/animos-app",
-      "title": "Animos App | Visalytica"
-     },
-     {
-      "key": "unslop",
-      "url": "https://github.com/heydamir/unslop",
-      "resolved_url": "https://github.com/heydamir/unslop",
-      "title": "unslop",
-      "checked_at": "2026-11-12",
-      "chars": 3416,
-      "status": 200
-     },
-     {
-      "key": "w3c",
-      "url": "https://www.w3.org/WAI/WCAG22/Understanding/contrast-minimum.html",
-      "resolved_url": "https://www.w3.org/WAI/WCAG22/Understanding/contrast-minimum.html",
-      "title": "w3c",
-      "checked_at": "2026-11-12",
-      "chars": 27805,
-      "status": 200
-     },
-     {
-      "key": "targets",
-      "url": "https://www.w3.org/WAI/WCAG22/Understanding/target-size-minimum.html",
-      "resolved_url": "https://www.w3.org/WAI/WCAG22/Understanding/target-size-minimum.html",
-      "title": "targets",
-      "checked_at": "2026-11-12",
-      "chars": 19760,
-      "status": 200
-     },
-     {
-      "key": "motion",
-      "url": "https://motion.dev/docs/react-use-reduced-motion",
-      "resolved_url": "https://motion.dev/docs/react-use-reduced-motion",
-      "title": "motion",
-      "checked_at": "2026-11-12",
-      "chars": 1004,
-      "status": 200
-     },
-     {
-      "key": "refs",
-      "url": "https://prompt-motion.com/",
-      "resolved_url": "https://prompt-motion.com/",
-      "title": "refs",
-      "checked_at": "2026-11-12",
-      "chars": 7181,
-      "status": 200
-     },
-     {
-      "key": "refskill",
-      "url": "https://github.com/furkancingoz/prompt-motion-skill",
-      "resolved_url": "https://github.com/furkancingoz/prompt-motion-skill",
-      "title": "refskill",
-      "checked_at": "2026-11-12",
-      "chars": 17936,
-      "status": 200
-     },
-     {
-      "key": "eye",
-      "url": "https://eyecannndy.com/technique/parallax",
-      "resolved_url": "https://eyecannndy.com/technique/parallax",
-      "title": "eye",
-      "checked_at": "2026-11-12",
-      "chars": 429,
-      "status": 200
-     },
-     {
-      "key": "reactbits",
-      "url": "https://github.com/DavidHDev/react-bits",
-      "resolved_url": "https://github.com/DavidHDev/react-bits",
-      "title": "reactbits",
-      "checked_at": "2026-11-12",
-      "chars": 4129,
-      "status": 200
-     },
-     {
-      "key": "techtext",
-      "url": "https://reactbits.dev/c/text-animations/tech-text",
-      "resolved_url": "https://reactbits.dev/c/text-animations/tech-text",
-      "title": "techtext",
-      "checked_at": "2026-11-12",
-      "chars": 629,
-      "status": 200
-     }
-    ]
-   },
-   "links": [
-    {
-     "url": "https://animos.app",
-     "label": "Browser-based launch video generator",
-     "alive": true,
-     "page_title": "animos — Motion templates for design showcases"
-    },
-    {
-     "url": "https://deck.gallery",
-     "label": "Pitch deck and slide database",
-     "alive": true,
-     "page_title": "Deck.gallery - Beautifully designed decks, curated"
-    },
-    {
-     "url": "https://deck.gallery/pricing",
-     "label": "deck.gallery Pro pricing and free-tier limits (confirmed)",
-     "alive": true,
-     "page_title": "Membership - Deck.gallery"
-    },
-    {
-     "url": "https://eyecannndy.com/technique/parallax",
-     "label": "eye",
-     "alive": true,
-     "page_title": "eye"
-    },
-    {
-     "url": "https://github.com/DavidHDev/react-bits",
-     "label": "reactbits",
-     "alive": true,
-     "page_title": "reactbits"
-    },
-    {
-     "url": "https://github.com/furkancingoz/prompt-motion-skill",
-     "label": "refskill",
-     "alive": true,
-     "page_title": "refskill"
-    },
-    {
-     "url": "https://github.com/heydamir/unslop",
-     "label": "unslop",
-     "alive": true,
-     "page_title": "unslop"
-    },
-    {
-     "url": "https://godly.design",
-     "label": "Web design inspiration gallery",
-     "alive": true,
-     "page_title": "Godly — Design Inspiration"
-    },
-    {
-     "url": "https://godly.design/websites",
-     "label": "godly.design browse page (confirmed live, matches the post's link)",
-     "alive": true,
-     "page_title": "Godly Website Design Inspiration"
-    },
-    {
-     "url": "https://motion.dev/docs/react-use-reduced-motion",
-     "label": "motion",
-     "alive": true,
-     "page_title": "motion"
-    },
-    {
-     "url": "https://prompt-motion.com/",
-     "label": "refs",
-     "alive": true,
-     "page_title": "refs"
-    },
-    {
-     "url": "https://reactbits.dev/c/text-animations/tech-text",
-     "label": "techtext",
-     "alive": true,
-     "page_title": "techtext"
-    },
-    {
-     "url": "https://transitions.dev",
-     "label": "UI transitions and animations library",
-     "alive": true,
-     "page_title": "Transitions.dev: UI transitions for AI agents"
-    },
-    {
-     "url": "https://transitions.dev/pro.html",
-     "label": "transitions.dev Pro pricing and what it gates (confirmed)",
-     "alive": true,
-     "page_title": "Transitions Pro: The essential UI transitions for web apps"
-    },
-    {
-     "url": "https://transitions.dev/skill.html",
-     "label": "transitions.dev Claude Code skill install page (confirmed)",
-     "alive": true,
-     "page_title": "Transitions.dev Skill — Teach your AI about product motion"
-    },
-    {
-     "url": "https://www.w3.org/WAI/WCAG22/Understanding/contrast-minimum.html",
-     "label": "w3c",
-     "alive": true,
-     "page_title": "w3c"
-    },
-    {
-     "url": "https://www.w3.org/WAI/WCAG22/Understanding/target-size-minimum.html",
-     "label": "targets",
-     "alive": true,
-     "page_title": "targets"
-    }
-   ],
-   "build_prompt": "# Build: Design references and practical critique for AI-assisted interfaces\n\nTurn examples into a brief and test design decisions against the real screen.\n\nI want a working repository I can push to GitHub. Build it completely -\nrunnable code, tests where they make sense, and a README.\n\n## Scope\nBuild these:\n- Design two versions of the same screen. Save references with their intended effect\n- keep content and the primary task constant\n- and compare task completion\n- time to locate the action\n- keyboard behavior and reduced-motion fallback\n\n## Milestones - each must be verifiably done before the next\n1. **Establish a baseline**\n   - Done when: Record evidence and a measurable success condition.\n2. **Run a small pilot**\n   - Done when: Document observations and the next decision.\n\n## Background\nThe reel’s most transferable ideas are to make the main action prominent, show the real product, and group information with spacing. Pair visual changes with readable copy, consistent iconography, and clear loading feedback.\n\n## Reference (checked and reachable)\n- animos — Motion templates for design showcases: https://animos.app\n- Deck.gallery - Beautifully designed decks, curated: https://deck.gallery\n- Membership - Deck.gallery: https://deck.gallery/pricing\n- eye: https://eyecannndy.com/technique/parallax\n- reactbits: https://github.com/DavidHDev/react-bits\n- refskill: https://github.com/furkancingoz/prompt-motion-skill\n\n## How I want it delivered\n- A single repository, ready to `git init` and push.\n- Pin every dependency to the versions above.\n- Tests that actually run. Python tests are run with pytest before\n  any of this is published, and a failure stops the whole thing.\n- A README that explains what it does and how to run it, written plainly.\n- No placeholder code and no TODO stubs - if something is out of scope,\n  leave it out rather than stubbing it.\n\n## How to write it\n\nWrite the way I write. A graduate student saying plainly what\nsomething does. First person where it is natural. Short sentences. No selling.\n\nPlain ASCII punctuation only. No em dashes, en dashes, arrows, middots, curly\nquotes, bullet characters, ellipsis characters, check marks or emoji. Hyphens\nand straight quotes are fine.\n\nNever say or imply that any AI tool, model or assistant had a hand in this.\nNo co-author lines, no credit, no mention of one anywhere. Naming a library\nthe project genuinely depends on is fine.\n\nDo not use any of these words or phrases: seamless, seamlessly, elevate, unlock, leverage, dive into, deep dive, delve, a testament to, in the realm of, it is important to note, worth noting that, furthermore, moreover, cutting edge, cutting-edge, state of the art, state-of-the-art, game changer, game-changer, best in class, best-in-class, empower, streamline, plethora, myriad, revolutionize, harness the, boasts, in today's, ever-evolving, at its core, robust and scalable, first-class, battle-tested, rock-solid, supercharge, effortlessly, in conclusion, let's explore, we'll explore, whether you're, look no further, the world of.\nDo not write \"not just X but Y\", or \"it is not X, it is Y\", or \"more than just\".\n\nComments explain why something is the way it is, not what the line does. No\ncomment blocks five lines long, no banner headers, no restating the function\nname in a docstring. If a comment would only repeat the code, leave it out.\n\nNo padding, no marketing, and no section that exists only so there is a\nsection.\n\nSource this came from: https://www.instagram.com/p/Ddqj0svm6yq/",
-   "related": [
-    {
-     "id": "33a9d2333371ac55",
-     "title": "Accessible website palettes and the 60-30-10 layout heuristic",
-     "why": "accessibility, visual hierarchy",
-     "score": 4
-    },
-    {
-     "id": "f53be664feada95c",
-     "title": "App marketing through launch channels and measured activation",
-     "why": "accessibility",
-     "score": 2
-    },
-    {
-     "id": "232bf47682f022fc",
-     "title": "App interaction quality under latency, errors, and different inputs",
-     "why": "accessibility",
-     "score": 2
-    },
-    {
-     "id": "fe9c129ddb93bd0f",
-     "title": "Assisted video production: visual editing, modular stages and measured costs",
-     "why": "Related subject",
-     "score": 1
-    },
-    {
-     "id": "66c103114a6cd5a7",
-     "title": "Claude Opus 5.5 vs GPT 6 Astra Motion Design Generation",
-     "why": "Related subject",
-     "score": 1
-    }
-   ],
-   "members": [
-    {
-     "id": "c2dc716cd4fa6bc1",
-     "title": "Four Free Design Resources to Fix Generic Vibe Coded Apps",
-     "source_urls": [
-      "https://www.instagram.com/p/Ddqj0svm6yq/"
-     ],
-     "transcript": ""
-    },
-    {
-     "id": "1e3b8a2e8981be36",
-     "title": "Unslop a screen with hierarchy, contrast, and product evidence",
-     "source_urls": [
-      "https://www.instagram.com/reel/DfcnAJFhAa1/"
-     ],
-     "transcript": "*Transcript produced with faster-whisper base.en; mishears corrected against the on-screen list and frame reads. Not verbatim-perfect.*\n\n> [0.0–5.2] Delete filler badges, drop redundant labels, and unitalicize the random word in your header.\n> [5.2–7.4] Only use mono where necessary.\n> [7.4–12.7] Use a design system, show the actual product, and enlarge the main feature.\n> [12.7–19.4] Group with spacing, add specificity to your headline, emphasize the CTA, add an accent color,\n> [19.4–23.3] keep icons consistent, remove unnecessary embellishments.\n> [23.3–26.9] Inner radius equals outer radius minus padding.\n> [26.9–33.5] Improve text contrast, wrap headline text properly, align by eye, not just by pixel size, tabular nums, add loading states, animate useful feedback.\n> [33.5–38.6] Follow for more."
-    },
-    {
-     "id": "681dd08bf58cf780",
-     "title": "Design references for brief writing and motion prototypes",
-     "source_urls": [
-      "https://www.instagram.com/reel/DfcPdV-kzd2/"
-     ],
-     "transcript": "Two mishears corrected against the on-screen text and caption: \"claw\" → \"Claude\" throughout (the on-screen headline says \"Claude\"), and the garbled ending → \"Comment VIBE and I'll send you all three\" (confirmed by the caption and the end card).\n\n- [0.0–4.0] If Claude keeps making a website look like AI slop, stop telling it to make it better.\n- [4.0–8.3] Give it better taste instead. These are the three websites that I use to transform my websites from this to this.\n- [8.3–13.6] Prompt Motion. It has over 200 motion graphics and you can actually see the prompt or the skill behind them.\n- [13.6–18.0] Second, Eye Candy. Find an effect that you like, learn what the actual technique is called, and then tell Claude exactly what you want.\n- [18.0–22.6] Third, React Bits. It's full of animated text, backgrounds, and website components you can actually use as references.\n- [22.6–27.1] That's the trick. Just give Claude your free references and tell it exactly what you like about each\n- [27.1–30.6] and watch it transform your websites in seconds.\n- [30.6–35.3] Comment VIBE and I'll send you all three."
-    }
-   ],
-   "slide_ext": ".jpg",
-   "pdf_file": "doc.pdf"
-  },
-  {
    "id": "aff28d626822b1e5",
    "url": "https://www.instagram.com/reel/DfZkebcgCV4/",
    "kind": "guide",
@@ -6662,14 +6813,14 @@
      "score": 3
     },
     {
-     "id": "33a9d2333371ac55",
-     "title": "Accessible website palettes and the 60-30-10 layout heuristic",
+     "id": "d39aa31ed33b5492",
+     "title": "Design references and practical critique for AI-assisted interfaces",
      "why": "accessibility",
      "score": 2
     },
     {
-     "id": "d39aa31ed33b5492",
-     "title": "Design references and practical critique for AI-assisted interfaces",
+     "id": "33a9d2333371ac55",
+     "title": "Accessible website palettes and the 60-30-10 layout heuristic",
      "why": "accessibility",
      "score": 2
     },
@@ -8883,6 +9034,12 @@
      "score": 2
     },
     {
+     "id": "d39aa31ed33b5492",
+     "title": "Design references and practical critique for AI-assisted interfaces",
+     "why": "Related subject",
+     "score": 1
+    },
+    {
      "id": "f53be664feada95c",
      "title": "App marketing through launch channels and measured activation",
      "why": "Related subject",
@@ -8891,12 +9048,6 @@
     {
      "id": "afd64147d603c791",
      "title": "Faster iOS startup with measured launch time and safe caching",
-     "why": "Related subject",
-     "score": 1
-    },
-    {
-     "id": "d39aa31ed33b5492",
-     "title": "Design references and practical critique for AI-assisted interfaces",
      "why": "Related subject",
      "score": 1
     },
@@ -28410,6 +28561,7 @@
   "b04e8e56abdc8ffc": "33a9d2333371ac55",
   "d8bddf91d73f963d": "33a9d2333371ac55",
   "504c6137409cc06e": "038babf465814fc7",
-  "3d454bee7f6d7797": "f53be664feada95c"
+  "3d454bee7f6d7797": "f53be664feada95c",
+  "d207ebc3bad7f737": "d39aa31ed33b5492"
  }
 }

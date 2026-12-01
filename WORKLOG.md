@@ -1,6 +1,6 @@
 # Kiln overhaul, September 2026
 
-### December 1, 2026 — four new Muse dossiers
+### December 1, 2026 — five new Muse dossiers
 
 - Added an iOS startup guide that separates first render from the first useful
   action. It checks the reported timing ratios and includes a launch trial
@@ -11,8 +11,12 @@
 - Extended the app marketing topic with a first-screen onboarding experiment
   and the AI career topic with a production-readiness project. The combined
   guides retain every original reel link and source download.
-- Wrote four source guides and worksheets and refreshed two combined guides.
-  The library now has 78 topics and 131 original sources.
+- Added the six-pass dashboard review to the existing interface-design topic.
+  Recalculated two accent colors on white and on the reel's warm background,
+  checked the public Unslop install instructions, and recorded how the reel's
+  changing data and copy limit the comparison.
+- Wrote five source guides and worksheets and refreshed three combined guides.
+  The library now has 78 topics and 132 original sources.
 
 ### November 18, 2026 — seven new Muse dossiers
 

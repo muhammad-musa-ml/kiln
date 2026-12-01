@@ -6,7 +6,7 @@ Saved ideas, researched into something useful.
 
 Kiln starts with a **Muse-produced Markdown dossier**, researches the practical next steps against current sources, and turns overlapping reels into one topic with guides, source links, prompts, commands, PDFs and project ideas. Every original URL remains attached.
 
-The **December 1, 2026** update adds four reel dossiers on iOS startup performance, mobile onboarding, production AI engineering, and self-hosted fonts. The library contains **78 topics and 131 original sources**. Each new dossier includes a printable guide, a reusable prompt, a project idea, and a worksheet. [Update log](WORKLOG.md)
+The **December 1, 2026** update adds five reel dossiers on iOS startup performance, mobile onboarding, production AI engineering, self-hosted fonts, and dashboard design. The library contains **78 topics and 132 original sources**. Each new dossier includes a printable guide, a reusable prompt, a project idea, and a worksheet. [Update log](WORKLOG.md)
 
 ## Before and now
 
