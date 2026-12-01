@@ -17,6 +17,12 @@
   changing data and copy limit the comparison.
 - Wrote five source guides and worksheets and refreshed three combined guides.
   The library now has 78 topics and 132 original sources.
+- Passed 11 lifecycle tests and all 40 public audit checks. Reviewed all eight
+  new or updated PDFs and verified 644 served files against the final export.
+- Matched all five originals to their live publication receipts before moving
+  them to Kilned. Verified 99 archived dossiers on Drive and locally. The
+  researched folder has five image attachments and no pending Markdown. The
+  links document has no pending URLs.
 
 ### November 18, 2026 — seven new Muse dossiers
 
