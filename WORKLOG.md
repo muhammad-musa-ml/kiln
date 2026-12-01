@@ -1,5 +1,19 @@
 # Kiln overhaul, September 2026
 
+### December 1, 2026 — four new Muse dossiers
+
+- Added an iOS startup guide that separates first render from the first useful
+  action. It checks the reported timing ratios and includes a launch trial
+  worksheet, a staged loading plan, and guidance on caching and authentication.
+- Added a self-hosted fonts guide with license, network, and display checks.
+  It records the scope of the Munich court's 2022 ruling and the status of the
+  pending CJEU referral as checked on December 1.
+- Extended the app marketing topic with a first-screen onboarding experiment
+  and the AI career topic with a production-readiness project. The combined
+  guides retain every original reel link and source download.
+- Wrote four source guides and worksheets and refreshed two combined guides.
+  The library now has 78 topics and 131 original sources.
+
 ### November 18, 2026 — seven new Muse dossiers
 
 - Combined five palette reels into one topic with independently calculated
